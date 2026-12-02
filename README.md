@@ -64,13 +64,6 @@ and building a strong foundation in technology.
 - Data preprocessing and analysis
 - Git and GitHub
 
-## 💡 Development Philosophy
-
-Learn consistently. Build practically. Improve continuously.
-
----
-
-<div align="center">
 
 ### WAHEEDCORE
 
