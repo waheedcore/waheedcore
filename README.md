@@ -63,12 +63,6 @@ and building a strong foundation in technology.
 - Machine Learning fundamentals
 - Data preprocessing and analysis
 - Git and GitHub
-
-
-### WAHEEDCORE
-
-*🚀 Learning. Building. Evolving.*
-
 </div>
 
 <!--
