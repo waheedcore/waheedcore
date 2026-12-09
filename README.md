@@ -21,6 +21,3 @@
   <img src="https://www.gitskins.com/api/section/atlas-log?username=waheedcore&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
 </picture>
 
-
-<p align="center"><img src="https://skillicons.dev/icons?i=python,cpp,js,numpy,matplotlib,sklearn,pandas,jupyter,html,git,vscode,github"/><img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white"/></p>
-
