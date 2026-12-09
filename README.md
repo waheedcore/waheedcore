@@ -1,81 +1,27 @@
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=waheedcore"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=waheedcore&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=waheedcore&mode=dark&v=2026-11-11" width="100%" alt="Abdul Waheed's repositories as a metro map, one line per language" />
+</picture></a>
 
-<div align="center">
+<sub>Every line is a language I write; every stop is one of my projects.</sub>
 
-# ABDUL WAHEED
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-about?username=waheedcore&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-about?username=waheedcore&mode=dark&v=2026-11-11" width="100%" alt="About Abdul Waheed: BCA Student | Python Learner | Exploring AI &amp;amp; Machine Learning" />
+</picture>
 
-### BCA Student | Aspiring Software Developer
+<a href="https://github.com/waheedcore/Machine-learning-programs"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=waheedcore&i=0&r=Machine-learning-programs&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=waheedcore&i=0&r=Machine-learning-programs&mode=dark&v=2026-11-11" width="49%" alt="Machine-learning-programs: " /></picture></a> <a href="https://github.com/waheedcore/waheedcore"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-card?username=waheedcore&i=1&r=waheedcore&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/metro-card?username=waheedcore&i=1&r=waheedcore&mode=dark&v=2026-11-11" width="49%" alt="waheedcore: " /></picture></a>
 
-💻 Exploring Python, Artificial Intelligence & Machine Learning.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=waheedcore&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-stack?username=waheedcore&mode=dark&v=2026-11-11" width="100%" alt="Languages: Jupyter Notebook" />
+</picture>
 
-[GitHub Profile](https://github.com/waheedcore)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=waheedcore&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-log?username=waheedcore&mode=dark&v=2026-11-11" width="100%" alt="The last 26 weeks of contributions, the streak and the year" />
+</picture>
 
-</div>
+<a href="https://github.com/waheedcore">GitHub</a>
 
----
-
-## 👨‍💻 About
-
-I am a BCA student with an interest in software development,
-programming and emerging technologies.
-
-Currently, I am focused on strengthening my programming
-fundamentals and exploring the fields of Artificial Intelligence
-and Machine Learning.
-
-I believe in continuous learning, practical experimentation
-and building a strong foundation in technology.
-
-## 🎯 Areas of Interest
-
-- 🐍 Python Programming
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 📊 Data Science
-- ⚙️ Software Development
-
-
-## 🛠️ Tech Stack
-
-### 💻 Programming & Web Development
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,js" />
-</p>
-
-### 📊 Data Analysis & Visualization
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white" />
-</p>
-
-### 🤖 Machine Learning
-
-<p>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-</p>
-
-
-## 📚 Currently Learning
-
-- Python
-- Machine Learning fundamentals
-- Data preprocessing and analysis
-- Git and GitHub
-</div>
-
-<!--
-**waheedcore/Waheedcore** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=waheedcore">GitSkins</a></sub>
